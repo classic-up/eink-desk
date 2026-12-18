@@ -1,0 +1,15 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.16,
+        "min_track_width": 0.16,
+        "min_via_diameter": 0.55,
+        "min_via_drill": 0.3
+      }
+    }
+  },
+  "meta": {"filename": "pendant154.kicad_pro", "version": 1},
+  "sheets": [],
+  "text_variables": {}
+}
